@@ -1,14 +1,8 @@
-[![Navid · Software Engineering & Operations · Mission Control](./orbit.png)](http://aghae.com/)
+![Polaris — The guiding star for your business data](./polaris.png)
 
-I build tools that bring planning, builds, and deployments into one workspace.
+I'm Navid, and my main focus is **Polaris**, a modular platform for managing business data.
 
-### Mission Control
-
-My development dashboard brings together three parts of my daily work.
-
-- **Planning** · Decide what to work on today and review open tasks.
-- **Development** · Run projects, follow build logs, and see what changed.
-- **Delivery** · Package releases and review recent build results.
+I'm building Polaris so teams can start with the tools they need and add modules as their work changes. The same platform can support different industries, with a choice of features, themes, and branding for each business.
 
 **Tools I use** · C# · .NET · JavaScript · PowerShell · GitHub
 
